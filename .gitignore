@@ -1,0 +1,23 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated large media & intermediate artifacts
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.npz
+*.npy
+previews/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
